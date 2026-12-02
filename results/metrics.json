@@ -1,0 +1,82 @@
+{
+  "seed": 22,
+  "sklearn": "1.9.1",
+  "training_size": 120,
+  "holdout_size": 30,
+  "class_names": [
+    "setosa",
+    "versicolor",
+    "virginica"
+  ],
+  "features": [
+    "sepal length (cm)",
+    "sepal width (cm)",
+    "petal length (cm)",
+    "petal width (cm)"
+  ],
+  "cv_splits": 15,
+  "parameter_configs": 17,
+  "best_by_family": {
+    "KNeighborsClassifier": {
+      "params": {
+        "n_neighbors": 9
+      },
+      "mean_cv_macro_f1": 0.9610021786492375,
+      "std_cv_macro_f1": 0.03565810588066347,
+      "mean_cv_accuracy": 0.9611111111111111
+    },
+    "LogisticRegression": {
+      "params": {
+        "C": 10.0
+      },
+      "mean_cv_macro_f1": 0.9747691669260298,
+      "std_cv_macro_f1": 0.030036814205669518,
+      "mean_cv_accuracy": 0.9750000000000001
+    },
+    "SVC": {
+      "params": {
+        "C": 10.0,
+        "gamma": 0.1
+      },
+      "mean_cv_macro_f1": 0.9607365909326692,
+      "std_cv_macro_f1": 0.03909883112337223,
+      "mean_cv_accuracy": 0.9611111111111109
+    }
+  },
+  "selected_family": "LogisticRegression",
+  "holdout": {
+    "correct": 28,
+    "total": 30,
+    "accuracy": 0.9333333333333333,
+    "macro_f1": 0.9333333333333332,
+    "confusion_matrix": [
+      [
+        10,
+        0,
+        0
+      ],
+      [
+        0,
+        9,
+        1
+      ],
+      [
+        0,
+        1,
+        9
+      ]
+    ],
+    "errors": [
+      {
+        "row": 70,
+        "actual": "versicolor",
+        "prediction": "virginica"
+      },
+      {
+        "row": 133,
+        "actual": "virginica",
+        "prediction": "versicolor"
+      }
+    ]
+  }
+}
